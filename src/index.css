@@ -1,0 +1,62 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Inter, system-ui, sans-serif;
+  background: radial-gradient(circle at top, #161b2e 0%, #0d1020 52%);
+  color: #f8fafc;
+  min-height: 100vh;
+}
+
+.app-shell {
+  padding: 3rem 1.5rem;
+  max-width: 1040px;
+  margin: 0 auto;
+}
+
+.hero {
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+
+.hero h1 {
+  font-size: clamp(2.75rem, 5vw, 4.25rem);
+  letter-spacing: -0.05em;
+}
+
+.hero p {
+  margin-top: 1rem;
+  color: #d1d5db;
+  max-width: 680px;
+  margin-left: auto;
+  margin-right: auto;
+  line-height: 1.75;
+}
+
+.content {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.card {
+  background: rgba(15, 23, 42, 0.9);
+  border: 1px solid rgba(148, 163, 184, 0.15);
+  border-radius: 1rem;
+  padding: 1.75rem;
+  box-shadow: 0 30px 80px rgba(15, 23, 42, 0.35);
+}
+
+.card h2 {
+  margin-bottom: 0.75rem;
+  color: #ffffff;
+}
+
+code {
+  background: rgba(148, 163, 184, 0.12);
+  padding: 0.2rem 0.4rem;
+  border-radius: 0.4rem;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace;
+}
